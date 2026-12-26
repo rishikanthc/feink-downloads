@@ -1,0 +1,5 @@
+.DS_Store
+# Installers belong in Releases, not Git history.
+*.dmg
+*.pkg
+*.zip
