@@ -6,14 +6,22 @@ A native macOS menu-bar app that gives your Mac an e-paper look.
 
 ## Downloads
 
-The direct download is being prepared. No installer has been published yet.
-When available, signed and notarized installers will appear on the
-[Releases page](https://github.com/rishikanthc/feink-downloads/releases).
+[Download FeInk for Mac](https://github.com/rishikanthc/feink-downloads/releases/latest/download/FeInk.dmg)
 
-FeInk is planned to be free at launch. This is a download and release-notes
+Requires **macOS 14 Sonoma or later and an Apple silicon Mac**. The app is
+Developer ID signed and notarized by Apple. See the
+[Releases page](https://github.com/rishikanthc/feink-downloads/releases) for version
+notes and SHA-256 checksums.
+
+FeInk is free to download. This is a download and release-notes
 repository; the application source code is private.
 
-## Installation (once available)
+The direct edition includes room-light adaptation on Macs with a supported
+ambient-light sensor and Full backlight controls for supported built-in displays
+and external monitors. These hardware-dependent features are unavailable in the
+App Store edition. An App Store release is coming later.
+
+## Installation
 
 1. Download the `.dmg` asset from a release.
 2. Open it and drag FeInk into Applications.
